@@ -8,5 +8,4 @@ data/raw/*
 
 # Smieci systemowe i Jupytera
 .DS_Store
-.ipynb_checkpoints/
 __pycache__/

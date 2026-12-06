@@ -43,7 +43,7 @@ Pliki `.gitkeep` są tylko po to, żeby git zapamiętał puste foldery (git nie 
 ---
 
 ## Etap 0: Przygotowanie (git + GitHub)
-- [ ] `git init` w tym folderze, pierwszy commit
+- [x] `git init` w tym folderze, pierwszy commit
 - [ ] załóż puste repo na GitHubie, połącz (`git remote add origin ...`), `git push`
 - [ ] zrozum: czym jest commit, push, co robi `.gitignore`
 
