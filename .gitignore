@@ -9,3 +9,5 @@ data/raw/*
 # Smieci systemowe i Jupytera
 .DS_Store
 __pycache__/
+#Plan projektu
+PLAN.md
