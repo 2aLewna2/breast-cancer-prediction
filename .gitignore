@@ -1,13 +1,12 @@
-# Token do API Kaggle - NIGDY nie moze trafic na GitHuba
+#Kaggle API Token
 kaggle.json
 .env
 
-# Surowe dane pobieramy przez API, wiec nie trzymamy ich w repo
+#Raw data
 data/raw/*
 !data/raw/.gitkeep
 
-# Smieci systemowe i Jupytera
+#System junk
 .DS_Store
 __pycache__/
-#Plan projektu
-PLAN.md
+
