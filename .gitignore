@@ -1,5 +1,6 @@
 #Kaggle API Token
 kaggle.json
+kaggle_token.txt
 .env
 
 #Raw data
