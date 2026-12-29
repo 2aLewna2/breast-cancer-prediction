@@ -6,8 +6,11 @@ kaggle_token.txt
 #Raw data
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/data.csv
 
 #System junk
 .DS_Store
 __pycache__/
+.venv/
+.vscode/
 
