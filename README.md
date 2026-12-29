@@ -10,3 +10,11 @@ This is the key point. Despite the fact that both of these metrics are crucial, 
 
 That is why the goal is to maximize recall, while simultaneously keeping precision on reasonable levels.
 
+## Dataset
+The project uses the [Breast Cancer Wisconsin (Diagnostic)](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data) dataset from Kaggle, licensed under CC BY-NC-SA 4.0.
+
+- **569 patients:** 357 benign (63%) and 212 malignant (37%)
+- **30 numeric features** describing cell nuclei in FNA biopsy images
+- **Target:** `diagnosis` (M = malignant, B = benign)
+
+
